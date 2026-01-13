@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<div class="row">
+   <div class="h2 text-center p-3"><i class="fa fa-calendar"></i> <b class="fs-1" style="color:black;">Video Gallery</b></div><br/>
+    <div class="col-sm-1"></div>
+    <div class="col-sm-10">
+        <div class="row">
+            {% if video %}
+            {% for x in video %}
+            <div class="col-sm-4">
+                <div class="card w-100">
+  <iframe style="min-height:250px;" class="card-img-top w-100" src="{{x.vlink}}" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  <div class="card-body">
+    <h5 class="card-title">{{x.vtitle}}</h5>
+    <p class="card-text">For bright and healthy future or world's future.</p>
+    <p href="#" class="btn btn-outline-info">Posted Date:{{x.vdate}}</p>
+  </div>
+</div>
+            </div>
+            {% endfor %}
+            {% endif %}
+        </div>
+    </div>
+    <div class="col-sm-1"></div>
+</div>
+{% endblock %}

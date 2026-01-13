@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link href="{% static 'css/bootstrap.css' %}" rel="stylesheet"/>
+    <script src="{% static 'js/bootstrap.js' %}"></script>
+    <link href="{% static 'css/font-awesome.css' %}" rel="stylesheet"/>
+    <style>
+        .header
+        {
+        min-height:50px;
+        text-align:center;
+        }
+        .topbar
+        {
+        background-color: #FF7000;
+        color: #ffffff;
+        height:35px;
+        padding-top:6px;
+        margin-left:3px;
+        }
+        .ic
+        {
+        color:white;
+        height:25px;
+        width:25px;
+        padding-top:3px;
+        padding-left:2px;
+        margin-left:2px;
+        text-align:center;
+        }
+        .ic:hover
+        {
+        background:black;
+        border-radius:5px;
+        color:white;
+        transition:all ease 1s;
+        transform:rotate(360deg);
+        }
+        .menu
+        {
+        min-height:45px;
+
+        }
+        #menu ul li a
+        {
+        color:white;
+        }
+        #menu ul li a:hover
+        {
+        color:#bcaaa4;
+        transition:all ease 1s;
+        }
+        .mission
+        {
+        min-height:700px;
+        }
+        .membership
+        {
+        min-height:200px;
+        background:#dedede;
+        }
+        .offer
+        {
+        min-height:400px;
+        }
+        .btn
+    {
+    font-family:"Roboto",sans-serif;
+    font-size:18px;
+    font-weight:bold;
+    background:#ff7000;
+    min-width:130px;
+    min-height:50px;
+    padding:8px;
+    margin:23px;
+    text-align:center;
+    text-decoration:none;
+    text-transform :uppercaes;
+    color:#fff;
+    border-radius:5px;
+    cursor:pointer;
+    box-shadow:0 0 7px rgba(0, 0, 0, 0.1);
+    -webkit-transition-duration: 0.3s;
+    transition-duration: 0.3s;
+    -webkit-transition-property: box-shadow, transform;
+    transition-property: box-shadow, transform;
+    }
+    .btn:hover,.btn:focus,.btn:active
+    {
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    -webkit-transform: scale(1,1);
+    transform: scale(1.1);
+    }
+</style>
+</head>
+<body>
+<div class="outer">
+     <div class="topbar">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm-3 ">
+						<b>NGOO: Awesome Charity &amp; Non-profit</b>
+					</div>
+					<div class="col-sm-7 px-4 col-md-6">
+                    <div class="sosmed-icon pull-right">
+							<a href="https://www.facebook.com/"><i class="fa fa-facebook ic"></i></a>
+							<a href="https://twitter.com/"><i class="fa fa-twitter ic"></i></a>
+							<a href="https://www.instagram.com/"><i class="fa fa-instagram ic"></i></a>
+							<a href="https://www.youtube.com/"><i class="fa fa-youtube ic"></i></a>
+							<a href="https://in.pinterest.com/"><i class="fa fa-pinterest ic"></i></a>
+                    </div>
+					</div>
+				</div>
+			</div>
+		</div>
+    <div class="row header bg-light">
+        <div class="col-sm-1"></div>
+        <div class="col-sm-10">
+            <div class="row">
+                <div class="col-sm-3">
+                    <img src="{% static 'images/logo.jpg' %}" alt="..." style="min-height:70px; margin-top:10px; margin-right:150px;">
+                </div>
+                <div class="col-sm-9">
+                  <div class="row">
+                      <div class="col-sm-4 " style="min-height:80px;">
+                          <div class="row">
+                              <div class="col-sm-3" style="font-size:40px;min-height:80px;"><i class="fa fa-envelope text-warning m-4"></i></div>
+                              <div class="col-sm-9" style=" min-height:80px; text-align:left; "><p class="text m-3"><b>Mail:</b>
+                                  <br/>info@ngoocharity.com</p></div>
+                          </div>
+                      </div>
+                      <div class="col-sm-4">
+                           <div class="row">
+                              <div class="col-sm-3 pl-2" style="font-size:40px;min-height:80px;"><i class="fa fa-phone text-warning m-4"></i></div>
+                               <div class="col-sm-9" style="min-height:80px; text-align:left; "><p class="text m-3"><b>Call Us:</b>
+                                  <br/> +62 7100 1234</p></div>
+                          </div>
+                      </div>
+                      <div class="col-sm-4">
+                          <button class="btn" style="background:#ff7000;"><a href="/user/donatenow/">Donate Now</a></button>
+                      </div>
+                  </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-1"></div>
+    </div>
+    <div class="row menu bg-dark">
+<!-- start menu -->
+        <div class="col-sm-12 ">
+            <div class="row">
+                <div class="col-sm-2"></div>
+                <div class="col-sm-8 " style="padding-left:6%;">
+                    <nav class="navbar navbar-expand-lg navbar-light" id="menu">
+  <div class="container-fluid">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="/user/home/">
+              <i class="fa fa-home"></i> Home</a>
+          </li>
+             <li class="nav-item">
+          <a class="nav-link" href="/user/aboutus/"><i class="fa fa-address-card"></i> About US</a>
+        </li>
+          <li class="nav-item">
+          <a class="nav-link" href="/user/contactus/"><i class="fa fa-phone"></i> Contact Us</a>
+        </li>
+          <li class="nav-item">
+          <a class="nav-link" href="/user/donatenow/"><i class="fa fa-donate"></i> Donate Now</a>
+        </li>
+          <li class="nav-item">
+          <a class="nav-link" href="/user/ourevents/"><i class="fa fa-calendar"></i> Our Events</a>
+        </li>
+          <li class="nav-item">
+          <a class="nav-link" href="/user/membership/"><i class="fa fa-users"></i> Membership</a>
+        </li>
+
+          <li class="nav-item">
+          <a class="nav-link" href="/user/gallery/"><i class="fa fa-image"></i> Image Gallery</a>
+        </li>
+          <li class="nav-item">
+          <a class="nav-link" href="/user/videogallery/"><i class="fa fa-image"></i> Video Gallery</a>
+        </li>
+          <li class="nav-item">
+          <a class="nav-link" href="/admin/"><i class="fa fa-sign-in"></i> Login</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+                </div>
+                <div class="col-sm-2"></div>
+            </div>
+        </div>
+<!-- end menu -->
+    </div>
+    <div class="row content" style="min-height:550px;">
+        <div class="col-sm-12">
+            {% block content  %}
+
+            {% endblock %}
+        </div>
+    </div>
+    <footer class="bg-dark text-white pt-5 pb-4">
+        <div class="container text-center text-md-left">
+            <div class="row text-center text-md-left">
+                <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+                    <img src="{% static 'images/logo.jpg' %}" alt="..." style="min-height:70px; margin-top:10px; margin-right:150px;"><br/><br/>
+                    <p> Consectetur adipisicing elit sed do ei usmod tempor incididunt.
+                        enim ad minim veniam, quis nostrud exer citation ullamco laboris nisi ut aliquip.</p>
+                </div>
+                <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+                    <h5 class="text-uppercase text-warning mb-4 font-weight-bold ">Our Projects</h5>
+                    <p>
+                        <a href="#" class="text-white" style="text-decoration: none;"> Free Education</a>
+                    </p>
+                    <p>
+                        <a href="#" class="text-white" style="text-decoration: none;"> Clean Water</a>
+                    </p>
+                    <p>
+                        <a href="#" class="text-white" style="text-decoration: none;"> Free Treatment</a>
+                    </p>
+                    <p>
+                        <a href="#" class="text-white" style="text-decoration: none;"> Free Food</a>
+                    </p>
+                    <p>
+                        <a href="#" class="text-white" style="text-decoration: none;"> Free Cloths</a>
+                    </p>
+                    <p>
+                        <a href="#" class="text-white" style="text-decoration: none;"> </a>
+                    </p>
+                </div>
+                <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Quick Links</h5>
+                    <p>
+                        <a href="/user/ourevents/" class="text-white" style="text-decoration: none;"> Upcoming Events</a>
+                    </p>
+                    <p>
+                        <a href="/user/aboutus/" class="text-white" style="text-decoration: none;"> About Us</a>
+                    </p>
+                    <p>
+                        <a href="/user/gallery/" class="text-white" style="text-decoration: none;"> Gallery</a>
+                    </p>
+                    <p>
+                        <a href="/user/contactus/" class="text-white" style="text-decoration: none;"> Contact Us</a>
+                    </p>
+                    <p>
+                        <a href="/user/membership/" class="text-white" style="text-decoration: none;"> Our Volunteer</a>
+                    </p>
+                    <p>
+                        <a href="#" class="text-white" style="text-decoration: none;"></a>
+                    </p>
+
+                </div>
+                <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Contact Us</h5>
+                    <p>
+                        <i class="fa fa-home mr-3"></i> Jagdishpur, Ballia 277001.
+                    </p>
+                    <p>
+                        <i class="fa fa-envelope mr-3"></i> info@ngoocharity.com
+                    </p>
+                    <p>
+                        <i class="fa fa-phone mr-3"></i> +91 93352 29945
+                    </p>
+                    <p>
+                        <i class="fa fa-print mr-3"></i> +01 335 633 77
+                    </p>
+                </div>
+
+                </div>
+                <hr class="mb-4">
+            <div class="row align-items-center">
+                <div class="col-md-7 col-lg-8">
+                    <p>Copyright &copy;2021 All right reserved || &nbsp
+                    <strong class="text-warning ">Developed By: Amrita Tiwari</strong></p>
+                </div>
+                <div class="col-md-5 col-lg-4">
+                    <div class="text-center text-md-right">
+                        <ul  class="list-unstyled list-inline">
+                            <li class="list-inline-item">
+                                <a href="https://www.facebook.com/" class="btn-floating btn-sm text-white" style="font-size:23px;"><i class="fa fa-facebook"></i></a>
+                            </li>
+                            <li class="list-inline-item">
+                                <a href="https://twitter.com/" class="btn-floating btn-sm text-white" style="font-size:23px;"><i class="fa fa-twitter"></i></a>
+                            </li>
+                            <li class="list-inline-item">
+                                <a href="https://www.instagram.com/" class="btn-floating btn-sm text-white" style="font-size:23px;"><i class="fa fa-instagram"></i></a>
+                            </li>
+                            <li class="list-inline-item">
+                                <a href="https://www.youtube.com/" class="btn-floating btn-sm text-white" style="font-size:23px;"><i class="fa fa-youtube"></i></a>
+                            </li>
+                        </ul>
+                    </ul>
+                </div>
+            </div>
+            </div>
+        </div>
+    </footer>
+</div>
+</body>
+</html>
